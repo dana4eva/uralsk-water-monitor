@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NoticesPage() { return <div className="min-h-screen bg-[#f5f3ed] p-8 text-[#17334a]"><Link href="/engineer" className="font-bold text-[#176b87]">← Engineer home</Link><h1 className="display mt-10 text-5xl font-bold">Planned work notices</h1><p className="mt-3 text-[#5d7180]">Create and publish advisories for citizens near an affected area.</p><button className="mt-8 rounded-xl bg-[#e56d3d] px-4 py-3 font-bold text-white">+ Create notice</button></div>; }

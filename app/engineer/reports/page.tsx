@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function ReportsPage() { return <div className="min-h-screen bg-[#f5f3ed] p-8 text-[#17334a]"><Link href="/engineer" className="font-bold text-[#176b87]">← Engineer home</Link><h1 className="display mt-10 text-5xl font-bold">Citizen reports</h1><p className="mt-3 text-[#5d7180]">Live triage workspace. Connect Supabase to load incoming reports.</p><div className="mt-8 rounded-[22px] border border-[#d9dfdc] bg-white/60 p-8">No reports loaded in demo mode.</div></div>; }

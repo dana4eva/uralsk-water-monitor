@@ -1,0 +1,2 @@
+import PipeDetail from '@/components/PipeDetail';
+export default async function PipePage({ params }: { params: Promise<{ id: string }> }) { const { id } = await params; return <PipeDetail id={decodeURIComponent(id)} />; }
